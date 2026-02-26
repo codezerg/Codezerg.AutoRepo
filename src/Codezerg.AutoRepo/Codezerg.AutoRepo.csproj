@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+	<PropertyGroup>
+		<TargetFramework>netstandard2.0</TargetFramework>
+		<LangVersion>latest</LangVersion>
+		<Nullable>enable</Nullable>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<RootNamespace>Codezerg.AutoRepo</RootNamespace>
+		<PackageId>Codezerg.AutoRepo</PackageId>
+		<Description>A generic repository for LINQ2DB with automatic schema migration. Just define your entities — tables are created, columns are added, and types are altered automatically.</Description>
+		<Authors>Codezerg</Authors>
+		<PackageTags>repository;linq2db;sqlite;auto-migration;schema;orm</PackageTags>
+		<PackageLicenseExpression>MIT</PackageLicenseExpression>
+	</PropertyGroup>
+	<ItemGroup>
+		<InternalsVisibleTo Include="Codezerg.AutoRepo.Tests" />
+	</ItemGroup>
+	<ItemGroup>
+		<PackageReference Include="linq2db" Version="5.4.1" />
+	</ItemGroup>
+</Project>
